@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FalMera</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 30px;
+        }
+        
+        .contact-info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin: 15px 0;
+            padding: 10px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .contact-item i {
+            font-size: 1.5em;
+            margin-right: 15px;
+            color: #ee5a24;
+        }
+        
+        .faq-section {
+            margin-top: 30px;
+        }
+        
+        .faq-item {
+            margin: 15px 0;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        .faq-question {
+            padding: 15px;
+            background: #f8f9fa;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        
+        .faq-answer {
+            padding: 15px;
+            background: white;
+            display: none;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            color: #666;
+        }
+        
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔮 FalMera</h1>
+            <p>Size özel fal deneyimi için buradayız!</p>
+        </div>
+        
+        <div class="content">
+            <div class="contact-info">
+                <h2>📞 İletişim Bilgileri</h2>
+                
+                <div class="contact-item">
+                    <i>📱</i>
+                    <div>
+                        <strong>Telefon</strong><br>
+                        <a href="tel:+905442145724">0544 214 57 24</a>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <i>✉️</i>
+                    <div>
+                        <strong>E-posta</strong><br>
+                        <a href="mailto:bilalaydibn414@gmail.com">bilalaydibn414@gmail.com</a>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <i>⏰</i>
+                    <div>
+                        <strong>Destek Saatleri</strong><br>
+                        Pazartesi - Pazar: 09:00 - 18:00
+                    </div>
+                </div>
+            </div>
+            
+            <div class="faq-section">
+                <h2>❓ Sık Sorulan Sorular</h2>
+                
+                <div class="faq-item">
+                    <div class="faq-question">Uygulama nasıl kullanılır?</div>
+                    <div class="faq-answer">
+                        Uygulamayı açtıktan sonra 5 adet kahve fincanınızın resmini yüklemeniz yeterlidir.  Otomatik olarak falınız yorumlanacaktır.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">Uygulama ücretli mi?</div>
+                    <div class="faq-answer">
+                        Temel özellikler ücretsizdir. 
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">Gizlilik politikası nedir?</div>
+                    <div class="faq-answer">
+                        Kişisel verileriniz güvende! Verileriniz sadece uygulama iyileştirmeleri için anonim olarak kullanılır.
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>© 2024 Fal Uygulaması. Tüm hakları saklıdır.</p>
+        </div>
+    </div>
+    
+    <script>
+        // FAQ açılıp kapanması
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+            });
+        });
+    </script>
+</body>
+</html>
